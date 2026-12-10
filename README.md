@@ -90,7 +90,7 @@
 
 <br /><br />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=defaltastra&bg_color=282828&color=ebdbb2&line=fabd2f&point=fb4934&area=true&area_color=fe8019&hide_border=true&title_color=b8bb26" />
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=defaltastra&bg_color=282828&color=ebdbb2&line=fabd2f&point=fb4934&area=true&area_color=fe8019&hide_border=true&title_color=b8bb26" />
 
 <br /><br />
 
